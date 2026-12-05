@@ -1,0 +1,234 @@
+/* Style sheet created by Colby Eaton October 20th, 2026 */
+
+/* Style for body specifies BG color*/
+body {
+        background-color: #FFFF99;
+}
+
+/* STyle to create a fluid image like me whenI poop haha*/
+img {
+    max-width: 100%;
+}
+
+/* Styles for mobile layout even though they can just zoom in but okay*/
+
+/* Style for container centers page and sets width*/
+#container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/*Styke for header specifies top margins BG color & round border & center alignedblahblahblahblahblah */
+header {
+    margin-top: 0.2em;
+    background-color: #FFFFFF;
+    border-radius: 0.5em;
+    text-align: center;
+}
+
+/* Style for nav specifies text propertires */
+nav {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.25em;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Style specifies paddington and margerine for unordered list*/
+nav ul {
+    padding: 0;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+/* Style for nav li specifies the list and stuff like color and corners and things that make it look nice*/
+nav li {
+    background-color: #009933;
+    border-radius: 2em;
+    list-style-type: none;
+    margin: 0.3em;
+    padding: 0.4em;
+}
+
+/*make link look good*/
+nav li a {
+    color: white;
+    text-decoration: none;
+}
+
+/*Style displays mobile */
+.mobile {
+    display: inline;
+}
+.desktop {
+    display: none;
+}
+
+
+
+/* Style for main specifies block display & text properties */
+main {
+    display: block;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 1em;
+    margin-top: 0.5em;
+    padding: 1em;
+    border-radius: 1em;
+    background-color: #FFFFFF;
+    border-top: solid 0.2em #009933;
+    border-bottom: solid 0.2em #009933;
+}
+
+/* Styke for footer specifies font size and other text props */
+footer {
+    font-size: 0.70em;
+    text-align: center;
+    margin-top: 2em;
+}
+
+/* Style hides tabschlet schlass*/
+.tablet {
+    display: none;
+}
+
+/* Style specifies to not display the schlequip schlass*/
+.equip {
+    display: none;
+    float: left;
+    padding-right: 20px;
+}
+
+/* Media query for tabket view port targets screen size witha  minimum width of 660 pixels */
+@media only screen and (min-width: 660px) {
+
+/* STyle specifies a horizontal display for nav links */
+nav li {
+    display: inline;
+    float: left;
+    margin-left: 1%;
+    margin-right: 1%;
+    padding-left: 0;
+    padding-right: 0:
+    width: 18%;
+    white-space: nowrap;
+}
+
+/* style specifies clear and top margin props for main */
+main {
+    clear: left;
+    margin-top: 4em;
+}
+
+/* style specifies to hide the mobile class */
+.mobile {
+    display: none;
+}
+
+/*style specifies desktop class vis*/
+.desktop {
+    display: inline;
+}
+
+/* Style specifies equip class */
+.equip {
+    display: inline;
+    float: left;
+    margin-right: 1.5em;
+}
+
+/* Fixes the images not workling with rwxgt*/
+.items {
+    display: block;
+    list-style-position: inside;
+    margin-bottom: 5em;
+}
+
+/* style specifies to display tablet class*/
+.tablet {
+    display: block;
+}
+
+/* font weight for desc list terms */
+dt {
+    font-weight: bold;
+    margin-top: 0.7em;
+}
+
+}
+
+/* media query for desktop viewport*/
+@media only screen and (min-width: 830px) {
+
+/*Style specifies container width*/
+#container {
+    width: 80%;
+}
+
+/* style specifies nav margin & padding*/
+nav ul {
+    margin: 0;
+    padding-left: 0.50%;
+    padding-right: 0.50%;
+}
+
+/*style for nav li specifies border*/
+nav li {
+    border-radius: 0;
+    border-top: solid #000000;
+    border-bottom: solid #000000;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0;
+    width: 20%;
+}
+
+/*Style for nav links padding*/
+nav li a {
+    display: inline-block;
+    padding: 0.7em;
+}
+
+/*Style rules for a pseudo*/
+nav li a:link {
+    color: #FFFFFF;
+}
+
+nav li a:visited {
+    color: #FFFF99;
+}
+
+nav li a:hover {
+    color: #FFFF00;
+    font-style: italic;
+}
+
+/*Main for desktop viewport*/
+main {
+    border-style: none;
+    box-shadow: 0.5em 0.5em 0.5em #404040;
+    margin-bottom: 1em;
+    margin-top: 1em;
+}
+
+/*padding for paragraph*/
+main p {
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+}
+
+/*bottom margin for items*/
+.items {
+    margin-bottom: 6em;
+}
+
+/*Gradient added*/
+body {
+    background: -moz-linear-gradient (#FFFFFF, #FFFF99); /*Firefox*/
+    background: -o-linear-gradient (#FFFFFF, #FFFF99); /*Opera*/
+    background: -webkit-linear-gradient (#FFFFFF, #FFFF99); /*Chrome & Safari*/
+    background: linear-gradient (#FFFFFF, #FFFF99);
+    background-attachment: fixed;
+}
+
+}
